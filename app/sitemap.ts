@@ -12,6 +12,7 @@ const publicRoutes = [
   "/pricing/",
   "/bhupendra/",
   "/contact-us/",
+  "/lucknow/",
   "/work/",
   "/work/aegisprotection/",
   "/work/aegistrade/",
